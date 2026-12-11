@@ -1,0 +1,7 @@
+@"
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+mcp_server.log
+"@ | Set-Content -Path .gitignore -Encoding utf8
+dir .gitignore

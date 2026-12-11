@@ -1,0 +1,12 @@
+pandas
+duckdb
+plotly
+streamlit
+mcp<2
+langchain-core
+langchain-openai
+langchain-mcp-adapters
+langgraph
+nest_asyncio
+jupyter
+requests
